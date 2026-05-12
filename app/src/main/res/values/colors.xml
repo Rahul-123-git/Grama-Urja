@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="power_on_green">#2E7D32</color>
+    <color name="power_off_red">#C62828</color>
+    <color name="high_contrast_bg">#F5F5F5</color>
+    <color name="primary_blue">#1A237E</color>
+    <color name="grey_text">#757575</color>
+</resources>
